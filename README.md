@@ -19,4 +19,8 @@
 
 ![Language used](./profile/languages.svg)
 
+<!-- u8views:start -->
+[![nicolas-riera profile views](https://u8views.com/api/v1/github/profiles/246465461/views/day-week-month-total-count.svg)](https://u8views.com/github/nicolas-riera)
+<!-- u8views:end -->
+
 ⭐ *Thanks for stopping by!*
